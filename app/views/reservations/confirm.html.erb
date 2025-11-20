@@ -1,0 +1,22 @@
+<% content_for :stylesheets do %>
+  <%= stylesheet_link_tag "users_new", "data-turbo-track": "reload" %>
+<% end %>
+
+<% content_for :body_class, "account_background" %>
+<div class="center-container">
+
+  <%= form_with model: @reservation, url: reservations_path, method: :post, local: true do |f| %>
+  <h2>予約内容の確認</h2>
+    <p>チェックイン：<%= @reservation.start_date %></p>
+    <p>チェックアウト：<%= @reservation.end_date %></p>
+    <p>宿泊日数：<%= number_to_currency((@reservation.end_date - @reservation.start_date), unit:"日", precision: 0, format: "%n%u") %></p>
+    <p>人数：<%= @reservation.people %></p>
+    <p>支払い金額：<%= number_to_currency(@reservation.room.price * @reservation.people * (@reservation.end_date - @reservation.start_date), unit:"円", precision: 0, format: "%n%u") %></p>
+    <%= f.hidden_field :start_date %>
+    <%= f.hidden_field :end_date %>
+    <%= f.hidden_field :people %>
+    <%= f.hidden_field :room_id %>
+  
+    <%= f.submit "予約を確定する", class: "btn btn-primary" %>
+  <% end %>
+</div>

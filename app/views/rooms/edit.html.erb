@@ -1,0 +1,39 @@
+<% content_for :stylesheets do %>
+  <%= stylesheet_link_tag "rooms_new", "data-turbo-track": "reload" %>
+<% end %>
+
+<div class="center-container-room">
+
+<% content_for :body_class, "account_background" %>
+  <%= form_with model: @room, local: true do |f| %>
+    <h2>施設情報の編集</h2>
+      <div class="form-field">
+        <%= f.label :name, "施設名"  %><br>
+        <%= f.text_field :name, placeholder: "施設名を入力", class: 'form-control' %>
+      </div>
+  
+      <div class="form-field">
+        <%= f.label :detail, "施設詳細"  %><br>
+        <%= f.text_area :detail, placeholder: "施設詳細を入力", class: 'form-control' %>
+      </div>
+  
+      <div class="form-field">
+        <%= f.label :price, "宿泊料金"  %><br>
+        <%= f.number_field :price, placeholder: "1日あたりの料金を入力", class: 'form-control no-arrow' %>
+      </div>
+    
+      <div class="form-field">
+        <%= f.label :address, "住所" %><br>
+        <%= f.text_field :address, placeholder: "住所を入力", class: 'form-control' %>
+      </div>
+
+        <%= f.hidden_field :image, value: @room.cached_image_data, id: nil %>
+        <%= f.file_field :image %>
+
+      <ul class="actions"> 
+        <li class="actions"><%= f.submit "保存", class: "button btn btn-primary" %></li>
+        <li class="actions"><%= link_to "キャンセル", :back , class: "button btn btn-dark" %></li>
+      </li>
+
+    <% end %>
+</div>

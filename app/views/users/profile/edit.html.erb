@@ -1,0 +1,26 @@
+<% content_for :body_class, "account_background" %>
+<div class="center-container">
+
+  <%= form_with model: @user, url: users_profile_path, method: :patch, local: true do |f| %>
+    <h2>プロフィール設定</h2>
+    <div class="form-field">
+      <%= f.hidden_field :image, value: @user.cached_image_data %>
+      <%= f.file_field :image, accept: "image/*" %>
+    </div>
+
+    <div class="form-field">
+      <%= f.label :name, "名前" %><br>
+      <%= f.text_field :name, placeholder: "名前を入力", class: 'form-control' %>
+    </div>
+  
+    <div class="form-field">
+      <%= f.label :introduction, "自己紹介" %><br>
+      <%= f.text_area :introduction, placeholder: "自己紹介を入力", class: 'form-control' %>
+    </div>
+  
+    <ul class="actions"> 
+      <li class="actions"><%= f.submit "保存", class: "button btn btn-primary" %></li>
+      <li class="actions"><%= link_to "キャンセル", users_account_path, class: "button btn btn-dark" %></li>
+    </li>
+  <% end %>
+</div>

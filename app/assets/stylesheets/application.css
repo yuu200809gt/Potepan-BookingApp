@@ -13,3 +13,52 @@
  *= require_tree .
  *= require_self
  */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.Footer {
+  background-color: rgb(61, 23, 94);
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  left: 50px;
+  height: 200px;
+}
+
+.recommendation {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 400px;
+  gap: 10px;
+}
+
+.recommend_title {
+  padding: 20px;
+  font-size: 50px;
+  border-bottom: 1px solid orange;
+}
+
+.spot_content {
+  background-color: cornsilk;
+  border-radius: 25px;
+}
+
+.spot_font {
+  display: flex;
+  justify-content: center;
+  font-size: 200px;
+}

@@ -1,0 +1,41 @@
+<h2>予約済み一覧</h2>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th>画像</th>
+      <th>施設名</th>
+      <th>紹介文</th>
+      <th>合計料金</th>
+      <th>チェックイン</th>
+      <th>チェックアウト</th>
+      <th>予約確定日時</th>
+    </tr>
+  </thead>
+
+  <tbody>
+      <tr>
+        <% @reservations.each do |reservation| %>
+        <td></td>
+        <td></td>
+        <td>
+          <% if reservation.room.image_data? %>
+            <%= image_tag reservation.room.image_url, alt: "部屋画像", class: "reservation_icon"%>
+          <% else %>
+            <%= image_tag "defaultroom.png", alt: "部屋画像", class: "reservation_icon" %>
+          <% end %>
+        </td>
+        <td><%= reservation.room.name %></td>
+        <td><p style="width: 600px;"><%= reservation.room.detail %></p></td>
+        <td><%= number_to_currency(reservation.room.price * reservation.people * (reservation.end_date - reservation.start_date), unit:"円", precision: 0, format: "%n%u") %></td>
+        <td><%= reservation.start_date.strftime("%Y/%m/%d") %></td>
+        <td><%= reservation.end_date.strftime("%Y/%m/%d") %></td>
+        <td><%= reservation.created_at.strftime("%Y/%m/%d %H:%M") %></td>
+        <td></td>
+        <td></td>
+      </tr>
+       <% end %>
+  </tbody>
+</table>

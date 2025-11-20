@@ -1,0 +1,54 @@
+.main_content {
+  padding: 40px;
+  margin-left: 200px;
+  max-width: 1440px;
+}
+
+.room_item {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  margin-top: 50px;
+  margin-left: 200px;
+}
+
+.hotel_img_show{
+  width: 40%;
+  border-radius: 25px;
+  object-fit: contain;
+}
+
+.room_detail_show {
+  background-color: rgb(255, 212, 177);
+  border-radius: 25px;
+  padding: 20px 20px;
+  width: 1000px;
+}
+
+.room_detail_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.price_font_show {
+  margin-right: 20px;
+  color: green;
+}
+
+.reservation_show {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 40px;
+  border-radius: 25px;
+}
+
+.form_show {
+  margin-bottom: 10px;
+}
+
+.btn {
+  width: 100%; 
+}

@@ -1,0 +1,27 @@
+<% content_for :stylesheets do %>
+  <%= stylesheet_link_tag "rooms_index", "data-turbo-track": "reload" %>
+<% end %>
+<%= render "shared/search" %>
+<div class="room_total">
+  <p class="total"><strong><%= @rooms.count %></strong> 件が見つかりました。</p>
+  <ul class="room_list">
+    <% @rooms.each do |room| %>
+    <li class="Room">
+      <% if room.image_data? %>
+        <%= image_tag room.image_url, alt: "部屋画像", class: "hotel_img" %>
+      <% else %>
+        <%= image_tag "defaultroom.png", alt: "部屋画像", class: "hotel_img" %>
+      <% end %>
+    <div class="room_detail">
+      <h5 class="room_name"><%= room.name %></h5>
+      <p class="room_address"><%= room.address %></p>
+      <p class="hotel_detail"><%= room.detail %></p>
+      <div class = "detail_page">
+        <h4 class="price_font"><%= number_to_currency(room.price, unit:"円~", precision: 0, format: "%n%u") %></h4>
+        <p><%= link_to "詳細はこちら", room, class: "btn btn-success" %></p>
+      </div>
+    </div>
+    </li>
+    <% end %> 
+  </ul>
+</div>

@@ -1,0 +1,25 @@
+<% content_for :stylesheets do %>
+  <%= stylesheet_link_tag "devise_sessions_new", "data-turbo-track": "reload" %>
+<% end %>
+
+<% content_for :body_class, "account_background" %>
+<div class="center-container">
+
+  <%= form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
+    <h2>ログイン</h2>
+      <div class="form-field">
+        <%= f.label :email, "メールアドレス" %><br />
+        <%= f.email_field :email, autofocus: true, autocomplete: "email", placeholder: "メールアドレスを入力", class: "form-control" %>
+      </div>
+  
+      <div class="form-field">
+        <%= f.label :password, "パスワード" %><br />
+        <%= f.password_field :password, autocomplete: "current-password", placeholder: "パスワードを入力", class: "form-control" %>
+      </div>
+  
+      <ul class="actions">
+        <li class="actions"><%= f.submit "ログイン", class: "button btn btn-primary" %></li>
+        <li class="actions"><%= render "devise/shared/links" %></li>
+      </ul>  
+  <% end %>
+</div>

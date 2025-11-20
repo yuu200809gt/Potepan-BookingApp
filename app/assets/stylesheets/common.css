@@ -1,0 +1,116 @@
+.Nav {
+  background-color: rgb(61, 23, 94);
+  height: 100px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: space-between;
+}
+
+.nav_title {
+  position: relative;
+  left: 50px;
+}
+
+.no-style-link {
+  text-decoration: none;
+  color: #fff;  
+}
+
+li {
+  list-style: none;
+  text-decoration: none;
+  padding-left: 20px;
+}
+
+p {
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.logout_button {
+  display: flex;
+  align-items: center;
+  padding-top: .75rem;
+  padding-right: 40px;
+}
+
+.account_button {
+  display: flex;
+  align-items: center;
+  padding-top: .75rem;
+  padding-right: 40px;
+}
+
+.Logout {
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  display: inline-block;
+  padding: .5rem 1.5rem;
+}
+
+.Login {
+  color: #fff;
+  font-weight: 600;
+  background-color: #000;
+  border-radius: 6px;
+  display: inline-block;
+  padding: .5rem 2rem;
+}
+
+.New {
+  color: #fff;
+  font-weight: 600;
+  background-color: orange;
+  border-radius: 6px;
+  display: inline-block;
+  padding: .5rem 1.5rem;
+}
+
+.user_list {
+  text-decoration: none;
+}
+
+.search_container {
+  background-color: rgb(233, 224, 224);
+  height: 100px;
+}
+
+.icon_set > img {
+  border-radius: 20px;
+  object-fit: contain;
+  width: 80px;
+}
+
+.icon_set {
+  padding-right: 30px;
+}
+
+.dropdown {
+  display: flex;
+  padding-top: 30px;
+  padding-right: 30px;
+}
+
+.reservation_icon {
+  width: 80px;
+}
+
+.table {
+  vertical-align: middle !important;
+}
+
+.search_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.search_btn {
+  margin-top: 15px;
+}
