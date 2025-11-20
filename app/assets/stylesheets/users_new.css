@@ -1,0 +1,29 @@
+.account_background {
+  background-color: rgb(231, 222, 222);
+}
+
+.center-container {
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  padding: 0 50px 0 50px;
+  text-align: center;
+  margin: 200px auto;
+  border-radius: 5rem;
+  width: 500px;
+}
+
+.form-field {
+  text-align: left;
+}
+
+.button{
+  width: 300px;
+  padding-left: 20px;
+}
+
+.actions {
+  padding: 10px;
+}

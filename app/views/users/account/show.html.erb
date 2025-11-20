@@ -1,0 +1,27 @@
+<% content_for :stylesheets do %>
+  <%= stylesheet_link_tag "user_account", "data-turbo-track": "reload" %>
+<% end %>
+
+<section class="account_container">
+<h3>ユーザー設定</h3>
+<div class="account_main">
+  <ul class="setting_list">
+    <li class="setting_font_one"><%= link_to "アカウント", users_account_path %></li>
+    <li class="setting_font"><%= link_to "プロフィール", users_profile_path %></li>
+  </ul>
+  <div class="account_content">
+    <div class="account_content_header">
+      <h3>アカウント</h3>
+      <p><strong><%= link_to "✎ 編集", edit_user_registration_path, class: "symbol" %></strong></p>
+    </div>
+    <div class="account_content_main">
+      <h5 class="info_font">メールアドレス</h5>
+      <p class="info_font_second"><%= current_user.email %></p>
+    </div>
+    <div class="account_content_main">
+      <h5 class="info_font">パスワード</h5>
+      <p class="info_font_second"><strong>*********</strong></p>
+    </div>
+  </div>
+</div>
+</section>

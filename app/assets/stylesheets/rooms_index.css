@@ -1,0 +1,47 @@
+.room_total {
+  padding: 30px 0 0 30px;
+}
+
+.total {
+    font-size: 20px;
+}
+
+.room_list {
+  padding-top: 100px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Room {
+  background-color: rgb(255, 212, 177);
+  padding-left: 0;
+  border-radius: 25px;
+  width: calc((100% - 60px) / 3);
+}
+
+.hotel_img{
+  width: 100%;
+  border-radius: 25px 25px 0 0;
+}
+
+.room_detail {
+  padding: 10px 0 0 20px;
+}
+
+.hotel_detail {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3; 
+    overflow: hidden;
+}
+
+.detail_page {
+  display: flex;
+  justify-content: space-around;
+}
+
+.price_font {
+  color: green;
+}

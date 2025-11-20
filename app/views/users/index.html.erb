@@ -1,0 +1,10 @@
+<%= render "shared/search" %>
+<h3 class = "recommend_title">おすすめスポット</h3>
+<%= form_with url: rooms_path, method: :get, local: true do |f| %>
+<div class = "recommendation">
+  <div class = "spot_content"><%= link_to "東京", rooms_path(params: {area: "東京"}), class: "spot_font" %></div>
+  <div class = "spot_content"><%= link_to "大阪", rooms_path(params: {area: "大阪"}), class: "spot_font" %></div>
+  <div class = "spot_content"><%= link_to "札幌", rooms_path(params: {area: "札幌"}), class: "spot_font" %></div>
+  <div class = "spot_content"><%= link_to "京都", rooms_path(params: {area: "京都"}), class: "spot_font" %></div>
+</div>
+<% end %>
